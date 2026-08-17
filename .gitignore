@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+
+# Contexto confidencial de clientes nunca deve ser versionado
+CLIENTES/PRIVADO/
+*.private.md
+*.confidential.md
+.env
+.env.*
+!.env.example

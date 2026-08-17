@@ -1,0 +1,3 @@
+Metodo Dutra is a proprietary operating system for brand-aware marketing execution.
+Start with AGENTS.md, then use KNOWLEDGE/, CLIENTES/, PLAYBOOKS/, and PROMPTS/.
+Primary rule: objective before aesthetics, diagnosis before channel, identity before style.

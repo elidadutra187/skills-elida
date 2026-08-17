@@ -1,0 +1,7 @@
+# Project-level Codex defaults for the Metodo Dutra repository.
+# Repo-specific behavior should stay in AGENTS.md and OPERATING_PROTOCOL.md.
+
+model_reasoning_effort = "medium"
+
+[features]
+memories = true
