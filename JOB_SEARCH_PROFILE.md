@@ -8,7 +8,7 @@ Centralizar os ativos que devem ser usados sempre que a tarefa envolver vaga de 
 
 - LinkedIn: `https://www.linkedin.com/in/elidadutra/`
 - GitHub: `https://github.com/elidadutra187`
-- Notion: workspace da Élida Dutra conectado no Notion via conta `elidadutra182@gmail.com`
+- Notion: use the authorized private portfolio workspace; account details stay outside this public repository.
 
 ## Regra de uso
 
