@@ -14,11 +14,13 @@
 
 ### Changed
 
+- delimita a vitrine pública e o contexto operacional privado; substitui caminhos pessoais por referências portáveis
+
 - `scripts/validate_docs.py` passa a validar a existência e a estrutura mínima das skills
 - `CHATGPT_SETUP.md` passa a orientar o uso do GitHub conectado como fonte principal e da `main` como versão estável
 - `SYSTEM_PROMPT.md` passa a definir precedência entre repositório, conversa, memória e conhecimento geral
 - `CLIENTES/` passa a separar explicitamente perfis públicos de contexto confidencial
-- perfis públicos de Arthur Nunes Leilões, Inspire IP, Lacraste e Saldão Center foram revisados para remover ou evitar informações internas
+- perfis de clientes foram revisados e separados da camada metodológica pública
 - `.gitignore` passa a bloquear padrões de arquivos confidenciais de clientes e arquivos de ambiente
 
 ## [0.1.0] - 2026-07-07

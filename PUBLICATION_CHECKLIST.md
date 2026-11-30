@@ -4,6 +4,10 @@ Use este checklist antes de tornar o repositório público e antes de cada relea
 
 ## Privacidade e segurança
 
+- [ ] A licença vigente e a autoria dos materiais foram confirmadas; visibilidade pública não equivale a licença aberta.
+- [ ] Caminhos de usuário, contas pessoais, URLs privadas e instruções operacionais identificáveis foram substituídos por exemplos portáveis.
+- [ ] Conteúdo privado permanece no workspace autorizado, não em branches públicas, issues ou históricos de demonstração.
+
 - [ ] Nenhum token, senha, chave de API, cookie ou credencial está presente nos arquivos ou no histórico.
 - [ ] Nenhum dado pessoal sensível de clientes, colaboradores ou candidatos está exposto.
 - [ ] Nenhum contrato, proposta comercial ou informação confidencial foi publicado.

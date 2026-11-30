@@ -14,7 +14,7 @@ Sempre abra ou rode o Codex dentro deste repositorio quando o assunto for Metodo
 
 ### Nivel 2: instrucao global
 
-Mantenha um `C:\\Users\\elida\\.codex\\AGENTS.md` com a regra de trabalhar em modo `base-first` para qualquer projeto.
+Mantenha um `%USERPROFILE%/.codex/AGENTS.md` com a regra de trabalhar em modo `base-first` para qualquer projeto.
 
 ### Nivel 3: conversa
 

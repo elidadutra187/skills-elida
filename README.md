@@ -2,7 +2,7 @@
 
 Single Source of Truth do metodo de trabalho da Elida Dutra para marketing, branding, direcao de arte, UX, SEO, Google Ads, Meta Ads, automacao e IA.
 
-Este repositorio e a fonte canonica de contexto profissional da Elida para humanos, ChatGPT e outros agentes. A branch `main` representa a versao estavel; branches e pull requests representam propostas ainda nao consolidadas.
+Esta é a camada pública e demonstrativa do Método Dutra. O contexto operacional completo permanece em workspace privado autorizado. A branch `main` representa a versão estável desta vitrine; ela não concede acesso a clientes, contas ou materiais internos. Consulte [Escopo público e privacidade](PUBLIC_SCOPE.md).
 
 ## Objetivo
 
@@ -56,7 +56,7 @@ O foco nao e produzir "documentacao bonita". O foco e preservar criterios de dec
 
 ### No ChatGPT
 
-1. Conecte o GitHub e autorize `elidadutra187/metodo-dutra`.
+1. Para estudar a camada pública, use este repositório (`skills-elida`). A base operacional privada só deve ser conectada por quem tem autorização expressa.
 2. Crie um Projeto chamado `Metodo Dutra`.
 3. Copie `CHATGPT_PROJECT_INSTRUCTIONS.md` para as instrucoes do projeto.
 4. Use o projeto para conversas que devam seguir o metodo.
@@ -66,7 +66,7 @@ O foco nao e produzir "documentacao bonita". O foco e preservar criterios de dec
 
 1. Comece por `KNOWLEDGE/filosofia.md`.
 2. Leia o playbook mais proximo da tarefa.
-3. Consulte o cliente em `CLIENTES/` antes de propor qualquer peca ou campanha.
+3. Use o modelo fictício em `CLIENTES/`. Para trabalho real, consulte exclusivamente o contexto autorizado em ambiente privado.
 4. Use `TEMPLATES/` para registrar novos aprendizados.
 5. Atualize `CHANGELOG.md` sempre que uma regra, processo ou cliente mudar.
 6. Use `CHATGPT_SETUP.md`, `CHATGPT_PERFORMANCE.md`, `CODEX_SETUP.md` e `CLAUDE_SETUP.md` para configurar as superficies de conversa com esta base.

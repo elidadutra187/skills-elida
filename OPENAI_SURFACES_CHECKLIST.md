@@ -24,7 +24,7 @@ URL: `https://chatgpt.com/`
 
 1. Abrir Settings.
 2. Abrir `Custom Instructions`.
-3. Colar o texto de `C:\Users\elida\.codex\chatgpt-custom-instructions.md`.
+3. Colar o texto de `%USERPROFILE%/.codex/chatgpt-custom-instructions.md`.
 4. Salvar.
 
 ## 3. GitHub App no ChatGPT
