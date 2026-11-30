@@ -11,3 +11,11 @@ CLIENTES/PRIVADO/
 .env
 .env.*
 !.env.example
+
+# Local credentials and generated developer files
+!.env.*.example
+secrets/
+credentials/
+*.pem
+*.key
+*.log
